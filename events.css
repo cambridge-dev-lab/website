@@ -25,11 +25,33 @@
   all: unset;
 }
 
+.content-grid_hero {
+  border-top: 0;
+  padding-top: 0;
+}
+.days-col1 {
+  display: inline-block;
+  min-width: 2.3rem;
+  margin-right: 0.2rem;
+}
+.days-col2 {
+  display: inline-block;
+  min-width: 2.8rem;
+  margin-right: 0.2rem;
+}
+.h3_events {
+  font-size: 0.93rem;
+}
+.events-pic img{
+  max-width: 100%;
+  margin-top: 0.4rem;
+  border-radius: 0.1rem;
+}
 
 /* on a phone the photo sits under the text as a full-width band, same as the bootcamp page */
 @media (max-width: 680px) {
   .hero_events .hero-right {
-    display: block;
+    display: none;
     max-width: 100%;
     margin: 1.25rem 0 0 0;
     aspect-ratio: 16 / 9;
@@ -58,10 +80,12 @@
   .events-days {
     display: block;
     line-height: 1.35rem;
+    line-height: 1.5rem;
   }
   .events-contacts {
     display: block;
     line-height: 1.37rem; 
+    font-size: 0.92rem;
   }
   .events-room {
     margin-left: 0rem;
@@ -71,10 +95,3 @@
   }
 }
 
-.btn-action {
-  padding: 0.4rem 1.5rem;
-  margin-bottom: 0.2rem;
-}
-.btn-action {
-  min-width: calc(100% - 0rem);
-}
