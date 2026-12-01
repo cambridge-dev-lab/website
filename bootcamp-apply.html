@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MEMJGG002W"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-MEMJGG002W');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Application for the free weekend coding bootcamp in Cambridge, MA: 9 Saturdays, Jan 9 through Mar 6.">
+  <meta name="author" content="Cambridge Dev Lab">
+  <title>Apply | Weekend Coding Bootcamp</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://www.cambridge-dev.org/bootcamp-apply" />
+
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="logo_180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@450;600;700&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="nav.css" />
+  <link rel="stylesheet" href="bootcamp-apply.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="nav-left">
+      <a href="/" class="nav-text logo">DevLab</a>
+      <a href="/events" class="nav-text">Schedule</a>
+      <a href="/bootcamp" class="nav-text">Bootcamp</a>
+      <a href="/about" class="nav-text">About</a>
+      <a href="https://cambridge-dev.com" target="_blank" class="nav-text">Program</a>
+    </div>
+    <div class="nav-right">
+      <a href="https://discord.gg/wAMEqRMbdm" class="nav-icon" target="_blank" aria-label="Discord">
+        <img src="assets/discord.svg" alt="" />
+      </a>
+      <a href="https://www.meetup.com/boston-web-dev-class" class="nav-icon" target="_blank" aria-label="Meetup">
+        <img src="assets/meetup.svg" alt="" />
+      </a>
+      <a href="https://www.instagram.com/cambridge_dev_lab/" class="nav-icon nav-icon_instagram nav-hide-mobile" target="_blank" aria-label="Instagram">
+        <img src="assets/instagram.svg" alt="" />
+      </a>
+      <a href="https://maps.app.goo.gl/9hgsx3zojDt7i1Fr9" class="nav-icon nav-icon_map" target="_blank" aria-label="Map">
+        <img src="assets/marker.svg" alt="" />
+      </a>
+    </div>
+  </nav>
+
+<main class="apply-main">
+
+  <h1 class="h1 h1_apply">Application</h1>
+  <p class="apply-intro">
+    Coding bootcamp - 9 Saturdays, Jan&nbsp;9 through Mar&nbsp;6,
+    10:00&hairsp;am&hairsp;-&hairsp;2:30&hairsp;pm, at the 
+    <a href="https://maps.app.goo.gl/9hgsx3zojDt7i1Fr9" target="_blank">Cambridge Public Library</a>.
+    Apply by Jan&nbsp;4 and attend one in-person starter class before the bootcamp begins.
+    <a href="/bootcamp">About the bootcamp</a>
+  </p>
+
+  <!-- posts into the Google Form "Saturday Coding Bootcamp (Winter) — application".
+       entry.* names and radio values must match the form exactly (values break silently);
+       re-check after any form edit — question text can change, values and IDs cannot. -->
+  <form id="apply-form"
+        action="https://docs.google.com/forms/d/e/1FAIpQLSd9f-I04C8FXvMOB0Ps-0EbI0Ko84rCdp5ckLDa_WnKDoCjyA/formResponse"
+        method="POST">
+    <input type="hidden" name="fvv" value="1" />
+    <input type="hidden" name="pageHistory" value="0" />
+    <!-- honeypot: humans never see or fill this -->
+    <div class="apply-hp" aria-hidden="true">
+      <label>Leave this field empty <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+    </div>
+
+    <div class="apply-field">
+      <label class="apply-label" for="f-name">Name <span class="apply-req" aria-hidden="true">*</span></label>
+      <input class="apply-input" id="f-name" type="text" name="entry.766058199" required autocomplete="name" />
+    </div>
+
+    <div class="apply-field">
+      <label class="apply-label" for="f-email">Email <span class="apply-req" aria-hidden="true">*</span></label>
+      <input class="apply-input" id="f-email" type="email" name="entry.618281528" required autocomplete="email" />
+    </div>
+
+    <fieldset class="apply-field">
+      <legend class="apply-label">I'm 16 or older <span class="apply-req" aria-hidden="true">*</span></legend>
+      <label class="apply-choice">
+        <input type="checkbox" name="entry.548689435" value="Yes" required />
+        <span>Yes</span>
+      </label>
+    </fieldset>
+
+    <fieldset class="apply-field">
+      <legend class="apply-label">Attendance <span class="apply-req" aria-hidden="true">*</span></legend>
+      <label class="apply-choice">
+        <input type="radio" name="entry.664563094" value="I can attend all 9 Saturdays" required />
+        <span>I can attend all 9 Saturdays</span>
+      </label>
+      <label class="apply-choice">
+        <input type="radio" name="entry.664563094" value="I'll miss one Saturday and catch up that week (Mon/Wed session or on my own)" />
+        <span>I'll miss one Saturday and catch up that week (Mon/Wed session or on my own)</span>
+      </label>
+      <label class="apply-choice">
+        <input type="radio" name="entry.664563094" value="I'll miss two or more Saturdays (tell us in Comments)" />
+        <span>I'll miss two or more Saturdays (tell us in Comments)</span>
+      </label>
+    </fieldset>
+
+    <fieldset class="apply-field">
+      <legend class="apply-label">How many hours per week can you practice outside of class?<span class="apply-req" aria-hidden="true">*</span></legend>
+      <label class="apply-choice">
+        <input type="radio" name="entry.974635126" value="Under 2" required />
+        <span>Under 2</span>
+      </label>
+      <label class="apply-choice">
+        <input type="radio" name="entry.974635126" value="2–4" />
+        <span>2&hairsp;-&hairsp;4</span>
+      </label>
+      <label class="apply-choice">
+        <input type="radio" name="entry.974635126" value="4–8" />
+        <span>4&hairsp;-&hairsp;8</span>
+      </label>
+      <label class="apply-choice">
+        <input type="radio" name="entry.974635126" value="More than 8" />
+        <span>More than 8</span>
+      </label>
+    </fieldset>
+
+    <fieldset class="apply-field">
+      <legend class="apply-label">Our Mon/Wed evening meetups (5:30&hairsp;-&hairsp;8) are open during the cohort.
+        Would you be able to attend if you need help with homework? <span class="apply-req" aria-hidden="true">*</span></legend>
+      <label class="apply-choice">
+        <input type="radio" name="entry.1542440991" value="Most weeks" required />
+        <span>Most weeks</span>
+      </label>
+      <label class="apply-choice">
+        <input type="radio" name="entry.1542440991" value="Sometimes" />
+        <span>Sometimes</span>
+      </label>
+      <label class="apply-choice">
+        <input type="radio" name="entry.1542440991" value="No" />
+        <span>No</span>
+      </label>
+    </fieldset>
+
+    <section class="apply-note">
+      <h3 class="h3">Starter class</h3>
+      <p>Everyone completes one starter class before the bootcamp begins. Choose any of the following dates:</p>
+      <p>
+        <span class="strong">Mon/Wed meetups</span>: Dec 14, 16, 21, 23, 28 or 30; Jan 4 or 6<br>
+        5:30&hairsp;-&hairsp;8&hairsp;pm (arrive by 6:30)<br>
+      </p>
+      <p>
+        <span class="strong">Saturday meetups</span>: Dec 19, Dec 26 or Jan 2<br>
+        10:00&hairsp;-&hairsp;11:30&hairsp;am<br>
+      </p>
+      <p>
+        Bring a laptop if you have one. You'll install a code editor and make your first web page. 
+        The class takes about an hour, and no prior experience is needed.
+      </p>
+      <p>We'll confirm your bootcamp seat by email after your starter class.</p>
+    </section>
+
+    <fieldset class="apply-field">
+      <legend class="apply-label">When will you come for a starter class? <span class="apply-req" aria-hidden="true">*</span></legend>
+      <label class="apply-choice">
+        <input type="radio" name="entry.659002583" value="Already done it at a session" required />
+        <span>Already done it at a session</span>
+      </label>
+       <label class="apply-choice">
+        <input type="radio" name="entry.659002583" value="One of the Mon/Wed meetups" />
+        <span>One of the Mon/Wed meetups</span>
+      </label>
+      <label class="apply-choice">
+        <input type="radio" name="entry.659002583" value="One of the Saturday meetups" />
+        <span>One of the Saturday meetups</span>
+      </label>
+      <label class="apply-choice">
+        <input type="radio" name="entry.659002583" value="None of these dates work (see Comments)" />
+        <span>None of these dates work (see Comments)</span>
+      </label>
+    </fieldset>
+
+    <fieldset class="apply-field">
+      <legend class="apply-label">Do you have a laptop you can bring on Saturdays? <span class="apply-req" aria-hidden="true">*</span></legend>
+      <label class="apply-choice">
+        <input type="radio" name="entry.1895105139" value="Yes" required />
+        <span>Yes</span>
+      </label>
+      <label class="apply-choice">
+        <input type="radio" name="entry.1895105139" value="No, I'd need to borrow one" />
+        <span>No, I'd need to borrow one</span>
+      </label>
+    </fieldset>
+
+    <fieldset class="apply-field">
+      <legend class="apply-label">Coding experience <span class="apply-req" aria-hidden="true">*</span></legend>
+      <label class="apply-choice">
+        <input type="radio" name="entry.2061696219" value="None" required />
+        <span>None</span>
+      </label>
+      <label class="apply-choice">
+        <input type="radio" name="entry.2061696219" value="Started a tutorial or a class" />
+        <span>Started a tutorial or a class</span>
+      </label>
+      <label class="apply-choice">
+        <input type="radio" name="entry.2061696219" value="Some experience" />
+        <span>Some experience</span>
+      </label>
+    </fieldset>
+
+    <div class="apply-field">
+      <label class="apply-label" for="f-city">City or town you live in</label>
+      <input class="apply-input" id="f-city" type="text" name="entry.367521491" autocomplete="address-level2" />
+    </div>
+
+    <div class="apply-field">
+      <label class="apply-label" for="f-comments">Comments</label>
+      <div class="apply-sublabel">Anything else you'd like us to know</div>
+      <textarea class="apply-input" id="f-comments" name="entry.1097951589" rows="4"></textarea>
+    </div>
+
+    <button type="submit" class="btn-action apply-submit">Submit application</button>
+    <p class="apply-fineprint">
+      Trouble with the form? 
+      <!-- Use the
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSd9f-I04C8FXvMOB0Ps-0EbI0Ko84rCdp5ckLDa_WnKDoCjyA/viewform" target="_blank">Google Form version</a>
+      or e
+    -->Email <a href="mailto:classes@cambridge-dev.org">classes@cambridge-dev.org</a>.
+    </p>
+  </form>
+
+  <div id="apply-done" class="apply-done" hidden>
+    <h3 class="h3">Thank you for applying!</h3>
+    <p>Next step: attend one starter class at the library on any of the following dates:</p>
+    <p>
+      <span class="strong">Mon/Wed meetups</span>: Dec 14, 16, 21, 23, 28 or 30; Jan 4 or 6<br>
+      5:30&hairsp;-&hairsp;8&hairsp;pm (arrive by 6:30)<br>
+    </p>
+    <p>
+      <span class="strong">Saturday meetups</span>: Dec 19, Dec 26 or Jan 2<br>
+      10:00&hairsp;-&hairsp;11:30&hairsp;am<br>
+    </p>
+    <p>
+      See <a href="/bootcamp">details and schedule</a>.
+    </p>
+    <p>We'll confirm your bootcamp seat by email after the starter class.</p>
+  </div>
+
+  <iframe name="apply-target" id="apply-target" class="apply-hp" tabindex="-1" aria-hidden="true"></iframe>
+
+</main>
+
+<footer class="site-footer hide-desktop">
+  <a href="https://discord.gg/wAMEqRMbdm" class="nav-icon" target="_blank" aria-label="Discord">
+    <img src="assets/discord.svg" alt="" />
+  </a>
+  <a href="https://www.meetup.com/boston-web-dev-class" class="nav-icon" target="_blank" aria-label="Meetup">
+    <img src="assets/meetup.svg" alt="" />
+  </a>
+  <a href="https://maps.app.goo.gl/9hgsx3zojDt7i1Fr9" class="nav-icon nav-icon_map" target="_blank" aria-label="Map">
+    <img src="assets/marker.svg" alt="" />
+  </a>
+  <a href="https://www.instagram.com/cambridge_dev_lab/" class="nav-icon nav-icon_instagram" target="_blank" aria-label="Instagram">
+    <img src="assets/instagram.svg" alt="" />
+  </a>
+</footer>
+
+<script>
+  (function () {
+    var form = document.getElementById('apply-form');
+    var done = document.getElementById('apply-done');
+    var frame = document.getElementById('apply-target');
+    var submitted = false;
+
+    form.addEventListener('submit', function (e) {
+      if (form.elements['website'].value) { e.preventDefault(); return; }
+      // with JS the post goes to a hidden iframe; without JS it falls back
+      // to Google's own confirmation page
+      form.target = 'apply-target';
+      submitted = true;
+    });
+
+    frame.addEventListener('load', function () {
+      if (!submitted) return;
+      form.hidden = true;
+      done.hidden = false;
+      window.scrollTo(0, 0);
+      if (typeof gtag === 'function') gtag('event', 'bootcamp_apply_submit');
+    });
+  })();
+</script>
+</body>
+</html>

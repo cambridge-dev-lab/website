@@ -1,0 +1,121 @@
+/* APPLY PAGE */
+.apply-main {
+  max-width: 44rem;
+  padding-bottom: 20vh;
+}
+.apply-intro {
+  max-width: 34rem;
+  margin: 0.8rem 0 1.6rem;
+}
+.h1_apply {
+  font-size: min(2rem, 8vw);
+  text-transform: none;
+  margin-top: 4rem;
+}
+
+#apply-form {
+  max-width: 34rem;
+}
+
+.apply-field {
+  border: none;
+  margin: 0 0 1.5rem;
+}
+.apply-label {
+  display: block;
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 0.45rem;
+  line-height: 1.7rem;
+}
+.apply-sublabel {
+  font-size: 0.9rem;
+  color: rgba(0,0,0,0.6);
+  margin: -0.25rem 0 0.45rem;
+}
+.apply-req {
+  color: rgba(0,0,0,0.45);
+  font-weight: 450;
+}
+
+.apply-input {
+  display: block;
+  width: 100%;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.5;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid rgba(0,0,0,0.35);
+  border-radius: 0.3rem;
+  background: #fff;
+}
+.apply-input:focus {
+  outline: 2px solid rgba(157, 199, 30, 0.9);
+  outline-offset: 1px;
+  border-color: rgba(0,0,0,0.5);
+}
+textarea.apply-input {
+  resize: vertical;
+}
+
+.apply-choice {
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+  padding: 0.25rem 0;
+  font-size: 0.95rem;
+  line-height: 1.5rem;
+  max-width: 31rem;
+  cursor: pointer;
+}
+.apply-choice input {
+  flex-shrink: 0;
+  width: 1.05rem;
+  height: 1.05rem;
+  accent-color: rgb(111, 143, 13);
+  transform: translateY(0.15rem);
+  cursor: pointer;
+}
+
+.apply-note {
+  border-left: 3px solid rgba(157, 199, 30, 0.6);
+  padding-left: 1rem;
+  margin: 2rem 0 1.8rem;
+}
+.apply-note p {
+  font-size: 0.92rem;
+  max-width: 30rem;
+}
+
+.apply-submit {
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 0.6rem;
+}
+.apply-fineprint {
+  font-size: 0.85rem;
+  color: rgba(0,0,0,0.6);
+  max-width: 30rem;
+}
+
+.apply-done {
+  margin-top: 2.5rem;
+  max-width: 32rem;
+}
+
+/* honeypot + hidden iframe: off-screen, not display:none so the iframe still loads */
+.apply-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* bigger touch targets and no iOS zoom on focus */
+@media (max-width: 600px) {
+  .apply-input { font-size: 1.07rem; }
+  .apply-choice { padding: 0.35rem 0; }
+  .h1_apply { margin-top: 1.5rem; }
+}
