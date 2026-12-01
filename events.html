@@ -129,7 +129,7 @@
       <a href="https://www.meetup.com/boston-web-dev-class" class="nav-icon" target="_blank" aria-label="Meetup">
         <img src="assets/meetup.svg" alt="" />
       </a>
-      <a href="https://www.instagram.com/cambridge_dev_lab/" class="nav-icon nav-icon_instagram" target="_blank" aria-label="Instagram">
+      <a href="https://www.instagram.com/cambridge_dev_lab/" class="nav-icon nav-icon_instagram nav-hide-mobile" target="_blank" aria-label="Instagram">
         <img src="assets/instagram.svg" alt="" />
       </a>
       <a href="https://maps.app.goo.gl/9hgsx3zojDt7i1Fr9" class="nav-icon nav-icon_map" target="_blank" aria-label="Map">
@@ -144,7 +144,7 @@
   <section class="hero hero_events">
     <div class="hero-left">
       <h1 class="h1">Coding & Web Development Classes</h1>
-      <div class="hero-description">
+      <div class="hero-description hide-mobile">
         <h2 class="hero-description-text">Free coding classes in Cambridge, MA.</h2>
         All skill levels are welcome — whether you're a complete beginner, 
         an experienced developer who wants to share knowledge, 
@@ -160,7 +160,7 @@
   </section>
 
   <!-- CONTENT GRID -->
-  <div class="content-grid">
+  <div class="content-grid content-grid_hero">
     
     <div class="content-col">
       <section class="info-item">
@@ -168,36 +168,16 @@
           <img src="assets/calendar-day.svg" alt="" />
         </div>
         <div>
-          <h3 class="h3">Every Monday and Wednesday</h3>
+          <h3 class="h3 h3_events">Upcoming events</h3>
           <span class="events-days">
-            Wed, Dec 2 &nbsp;5:30&hairsp;-&hairsp;8pm &nbsp; <br>
-            Mon, Dec 7 &nbsp;5:30&hairsp;-&hairsp;8pm &nbsp; <br>
-            Wed, Dec 9 &nbsp;5:30&hairsp;-&hairsp;8pm &nbsp; <br>
-            Mon, Dec 14 &nbsp;5:30&hairsp;-&hairsp;8pm &nbsp; <br>
+            <span class="days-col1">Wed,</span> <span class="days-col2">Dec 2</span> &nbsp;5:30&hairsp;-&hairsp;8pm &nbsp; <br>
+            <span class="days-col1">Mon,</span> <span class="days-col2">Dec 7</span> &nbsp;5:30&hairsp;-&hairsp;8pm &nbsp; <br>
+            <span class="days-col1">Wed,</span> <span class="days-col2">Dec 9</span> &nbsp;5:30&hairsp;-&hairsp;8pm &nbsp; <br>
+            <span class="days-col1">Sat,</span> <span class="days-col2">Dec 12</span> &nbsp;10am&hairsp;-&hairsp;12pm &nbsp; <br>
+            <span class="days-col1">Mon,</span> <span class="days-col2">Dec 14</span> &nbsp;5:30&hairsp;-&hairsp;8pm &nbsp; <br>
           </span>
           <!-- * Dates can move due to holidays<br> -->
-        </div>
-      </section>
-
-      <section class="info-item">
-        <div class="info-icon">
-          <img src="assets/comment.svg" alt="" />
-        </div>
-        <div>
-          <h3 class="h3">Contacts</h3>
-          <span>
-            <span class="events-contacts">
-              (626) 689-9042&nbsp;-&nbsp;Maria<br>
-              classes@cambridge-dev.org<br>
-            </span>
-            <a href="https://discord.gg/wAMEqRMbdm" target="_blank" class="btn-action">
-              <span class="mobile-only">Community on Discord</span>
-              <span class="desktop-only">Community on Discord</span>
-            </a><br>
-            <a href="https://www.meetup.com/boston-web-dev-class" target="_blank" class="btn-action btn-action_secondary">
-              Events on Meetup
-            </a>
-          </span>
+           
         </div>
       </section>
 
@@ -206,11 +186,11 @@
           <img src="assets/marker.svg" alt="" />
         </div>
         <div>
-          <h3 class="h3">Location</h3>
+          <h3 class="h3 h3_events">Location</h3>
           <span>
             In person at the <a href="https://maps.app.goo.gl/9hgsx3zojDt7i1Fr9" target="_blank">Cambridge Public Library, 449 Broadway</a>. 
             Common area on the ground floor - look for the table with the event poster. <br>
-            Kids are welcome - parents stay with them; paper and crayons at the table.<br>
+            Kids are welcome with parents.<br>
           </span>
         </div>
       </section>
@@ -218,29 +198,57 @@
 
     <div class="content-col">
       <section>
-        <h3 class="h3">About Events:</h3>
+        <h3 class="h3 h3_events">About</h3>
         <ul class="list">
-          <li>learn to code: programming basics and web development</li>
+          <li>learn to code - all skill levels are welcome</li>
           <li>get help with your coding homework</li>
           <li>hang out and meet your neighbors</li>
           <li>bring your own projects and cowork</li>
           <li>help build a welcoming community around free education</li>
+          <li>all events are free</li>
+          <li>topics: front-end basics (HTML/CSS, JavaScript), React, Python, programming fundamentals, Git and more</li>
         </ul>
       </section>
       <section>
-        <h3 class="h3">Program: </h3>
-        <ul class="list">
-          <li>Programming fundamentals.</li>
-          <li>Git and other code management tools.</li>
-          <li>Front-end basics: HTML, CSS, JavaScript. </li>
-          <li>Advanced front-end: React.js. </li>
-          <li>Back-end: Python, APIs, SQL.</li>
-        </ul>
+        <h3 class="h3 h3_events">Contacts</h3>
+        <span class="events-contacts">
+          (626) 689-9042&nbsp;-&nbsp;Maria<br>
+          classes@cambridge-dev.org<br>
+        </span>
+        <div>
+          <a href="https://discord.gg/wAMEqRMbdm" target="_blank" class="btn-action">
+            <span class="mobile-only">Events & Community on Discord</span>
+            <span class="desktop-only">Community on Discord</span>
+          </a>
+          <a href="https://www.meetup.com/boston-web-dev-class" class="btn-action btn-action_secondary" target="_blank">Events on Meetup</a>
+        </div> 
+
+        
+        <!--
+        <div class="events-pic">
+          <img src="https://devclass-org.s3.us-east-2.amazonaws.com/800x420_Frame23.png" alt="Cambridge Dev Lab group" />
+        </div>
+        -->
       </section>
     </div>
 
   </div>
 </main>
+
+<footer class="site-footer hide-desktop">
+  <a href="https://discord.gg/wAMEqRMbdm" class="nav-icon" target="_blank" aria-label="Discord">
+    <img src="assets/discord.svg" alt="" />
+  </a>
+  <a href="https://www.meetup.com/boston-web-dev-class" class="nav-icon" target="_blank" aria-label="Meetup">
+    <img src="assets/meetup.svg" alt="" />
+  </a>
+  <a href="https://maps.app.goo.gl/9hgsx3zojDt7i1Fr9" class="nav-icon nav-icon_map" target="_blank" aria-label="Map">
+    <img src="assets/marker.svg" alt="" />
+  </a>
+  <a href="https://www.instagram.com/cambridge_dev_lab/" class="nav-icon nav-icon_instagram" target="_blank" aria-label="Instagram">
+    <img src="assets/instagram.svg" alt="" />
+  </a>
+</footer>
 
 </body>
 </html>
