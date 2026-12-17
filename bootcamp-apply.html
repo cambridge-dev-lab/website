@@ -60,8 +60,8 @@
     Coding bootcamp - 9 Saturdays, Jan&nbsp;9 through Mar&nbsp;6,
     10:00&hairsp;am&hairsp;-&hairsp;2:30&hairsp;pm, at the 
     <a href="https://maps.app.goo.gl/9hgsx3zojDt7i1Fr9" target="_blank">Cambridge Public Library</a>.
-    Apply by Jan&nbsp;4 and attend one in-person starter class before the bootcamp begins.
-    <a href="/bootcamp">About the bootcamp</a>
+    <span id="apply-descr">Apply by Jan&nbsp;4 and attend one in-person starter class before the bootcamp begins.</span>
+    <a href="/bootcamp">About&nbsp;the&nbsp;bootcamp</a>
   </p>
 
   <!-- posts into the Google Form "Saturday Coding Bootcamp (Winter) — application".
@@ -152,7 +152,7 @@
       <h3 class="h3">Starter class</h3>
       <p>Everyone completes one starter class before the bootcamp begins. Choose any of the following dates:</p>
       <p>
-        <span class="strong">Mon/Wed meetups</span>: Dec 14, 16, 21, 23, 28 or 30; Jan 4 or 6<br>
+        <span class="strong">Mon/Wed meetups</span>: Dec 21, 23, 28 or 30; Jan 4 or 6<br>
         5:30&hairsp;-&hairsp;8&hairsp;pm (arrive by 6:30)<br>
       </p>
       <p>
@@ -239,7 +239,7 @@
     <h3 class="h3">Thank you for applying!</h3>
     <p>Next step: attend one starter class at the library on any of the following dates:</p>
     <p>
-      <span class="strong">Mon/Wed meetups</span>: Dec 14, 16, 21, 23, 28 or 30; Jan 4 or 6<br>
+      <span class="strong">Mon/Wed meetups</span>: Dec 21, 23, 28 or 30; Jan 4 or 6<br>
       5:30&hairsp;-&hairsp;8&hairsp;pm (arrive by 6:30)<br>
     </p>
     <p>
@@ -276,6 +276,7 @@
     var form = document.getElementById('apply-form');
     var done = document.getElementById('apply-done');
     var frame = document.getElementById('apply-target');
+    var descr = document.getElementById('apply-descr');
     var submitted = false;
 
     form.addEventListener('submit', function (e) {
@@ -289,6 +290,7 @@
     frame.addEventListener('load', function () {
       if (!submitted) return;
       form.hidden = true;
+      descr.hidden = true;
       done.hidden = false;
       window.scrollTo(0, 0);
       if (typeof gtag === 'function') gtag('event', 'bootcamp_apply_submit');
